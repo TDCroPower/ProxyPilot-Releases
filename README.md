@@ -1,12 +1,25 @@
 # ProxyPilot
 
-ProxyPilot holt Residential-Proxies bei ByteProxies, ArcProxies oder IPCove, misst ihre Antwortzeiten und
-schreibt die schnellsten in die Datei `good.txt`. Nach jedem IP-Wechsel beim Anbieter misst es neu. Auf Wunsch
-überträgt es die Liste automatisch in eine Proxy-Liste der ProDealz App.
+[English version below](#english)
+
+ProxyPilot holt Residential-Proxies bei deinem Anbieter, misst ihre Antwortzeiten und schreibt die schnellsten in
+die Datei `good.txt`. Nach jedem IP-Wechsel misst es neu. Auf Wunsch überträgt es die Liste automatisch in eine
+Proxy-Liste der ProDealz App.
 
 Hier liegen die fertigen Versionen für Windows und macOS. Der Quellcode ist privat.
 
-[English version below](#english)
+## Anbieter
+
+| Anbieter | Login | API |
+| --- | :---: | :---: |
+| [ArcProxies](https://dashboard.arcproxies.io) | ✅ | ✅ |
+| [ByteProxies](https://dash.byteproxies.io) | ✅ | ❌ |
+| [IPCove](https://app.ipcove.com) | ✅ | ❌ |
+| [VisionNetworks](https://dashboard.visionnetworks.io) | ✅ | ❌ |
+
+Login heißt: E-Mail und Passwort wie im Dashboard des Anbieters. Bei VisionNetworks reicht ein Login über Google
+oder Discord nicht, dort brauchst du ein Passwort. Mehrere Anbieter lassen sich kombinieren, sie teilen sich dann
+die Anzahl der Proxies.
 
 ## Download
 
@@ -45,8 +58,7 @@ Die übrigen Werte passen für den Anfang.
 4. Danach prüft ein einzelner Proxy, ob seine IP gewechselt hat. Sobald das passiert, folgt der nächste Test mit
    derselben Liste.
 
-Mehrere Anbieter lassen sich kombinieren, sie teilen sich dann die Anzahl der Proxies. Ein Zeitplan beschränkt
-den Ablauf auf bestimmte Uhrzeiten und Wochentage. Die Oberfläche gibt es auf Deutsch und Englisch.
+Ein Zeitplan beschränkt den Ablauf auf bestimmte Uhrzeiten und Wochentage. Die Oberfläche gibt es auf Deutsch und Englisch.
 
 ## Anleitung
 
@@ -76,9 +88,20 @@ Die Anbieter rechnen nach Datenvolumen ab. Ein Test kostet etwa 8 KB je Proxy, b
 
 ## English
 
-ProxyPilot fetches residential proxies from ByteProxies, ArcProxies or IPCove, measures their response times and
-writes the fastest ones to `good.txt`. It measures again after every IP change and can transfer the list to a
-proxy list in the ProDealz app.
+ProxyPilot fetches residential proxies from your provider, measures their response times and writes the fastest
+ones to `good.txt`. It measures again after every IP change and can transfer the list to a proxy list in the
+ProDealz app.
+
+| Provider | Login | API |
+| --- | :---: | :---: |
+| [ArcProxies](https://dashboard.arcproxies.io) | ✅ | ✅ |
+| [ByteProxies](https://dash.byteproxies.io) | ✅ | ❌ |
+| [IPCove](https://app.ipcove.com) | ✅ | ❌ |
+| [VisionNetworks](https://dashboard.visionnetworks.io) | ✅ | ❌ |
+
+Login means the email and password you use in the provider's dashboard. For VisionNetworks, signing in with Google or
+Discord is not enough, you need a password there. Several providers can be combined and then share the number of
+proxies.
 
 Download the latest version from [Releases](https://github.com/TDCroPower/ProxyPilot-Releases/releases/latest):
 `ProxyPilot.exe` or the ZIP for Windows 10/11 (64-bit), `ProxyPilot-macOS.zip` for Macs with Apple silicon.
