@@ -19,7 +19,7 @@ Hier liegen die fertigen Versionen für Windows und macOS. Der Quellcode ist pri
 
 Login heißt: E-Mail und Passwort wie im Dashboard des Anbieters. Bei VisionNetworks reicht ein Login über Google
 oder Discord nicht, dort brauchst du ein Passwort. Mehrere Anbieter lassen sich kombinieren, sie teilen sich dann
-die Anzahl der Proxies.
+die Anzahl der Proxies. Bei ByteProxies und IPCove kannst du mehrere Länder auswählen.
 
 ## Download
 
@@ -57,6 +57,11 @@ Die übrigen Werte passen für den Anfang.
 3. Bis zum nächsten IP-Wechsel (Standard 30 Minuten) ruht es ohne Abfragen.
 4. Danach prüft ein einzelner Proxy, ob seine IP gewechselt hat. Sobald das passiert, folgt der nächste Test mit
    derselben Liste.
+5. Proxies, die zu oft eine schlechte IP bekommen (keine gültige Antwort oder sehr langsam), ersetzt es vor dem
+   nächsten Test durch frische vom selben Anbieter. Die Grenze ist einstellbar. Länder mit auffällig vielen
+   schlechten IPs meldet es im Hauptfenster.
+
+Gespeicherte Listen und Log-Zeilen löscht ProxyPilot nach 7 Tagen, auch diese Frist ist einstellbar.
 
 Ein Zeitplan beschränkt den Ablauf auf bestimmte Uhrzeiten und Wochentage. Die Oberfläche gibt es auf Deutsch und Englisch.
 
@@ -101,7 +106,10 @@ ProDealz app.
 
 Login means the email and password you use in the provider's dashboard. For VisionNetworks, signing in with Google or
 Discord is not enough, you need a password there. Several providers can be combined and then share the number of
-proxies.
+proxies. With ByteProxies and IPCove you can select several countries.
+
+Proxies that get a bad IP too often (no valid response or very slow) are replaced by fresh ones from the same
+provider. Saved lists and log lines are deleted after 7 days. Both limits can be changed in the settings.
 
 Download the latest version from [Releases](https://github.com/TDCroPower/ProxyPilot-Releases/releases/latest):
 `ProxyPilot.exe` or the ZIP for Windows 10/11 (64-bit), `ProxyPilot-macOS.zip` for Macs with Apple silicon.
